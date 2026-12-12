@@ -1,7 +1,7 @@
 package com.bulkflow.supply.platform.eb7747u20241f109.shared.infrastructure.persistence.jpa.assemblers;
 
-import com.bulkflow.supply.platform.shared.domain.model.valueobjects.MaterialQuantity;
-import com.bulkflow.supply.platform.shared.infrastructure.persistence.jpa.embeddables.MaterialQuantityPersistenceEmbeddable;
+import com.bulkflow.supply.platform.eb7747u20241f109.shared.domain.model.valueobjects.MaterialQuantity;
+import com.bulkflow.supply.platform.eb7747u20241f109.shared.infrastructure.persistence.jpa.embeddables.MaterialQuantityPersistenceEmbeddable;
 
 public final class MaterialQuantityPersistenceAssembler {
     private MaterialQuantityPersistenceAssembler() {}
