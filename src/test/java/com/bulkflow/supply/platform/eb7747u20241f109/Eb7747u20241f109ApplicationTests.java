@@ -1,4 +1,4 @@
-package com.campuslab.platform.eb7747u20241f109;
+package com.bulkflow.supply.platform.eb7747u20241f109;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
