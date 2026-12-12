@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 
 
-public record MaterialQuantity(BigDecimal amount, com.bulkflow.supply.platform.shared.domain.model.valueobjects.MaterialUnit unit) {
+public record MaterialQuantity(BigDecimal amount, com.bulkflow.supply.platform.eb7747u20241f109.shared.domain.model.valueobjects.MaterialUnit unit) {
     private static final BigDecimal MAX_AMOUNT = new BigDecimal("9999999999999.99");
 
     public MaterialQuantity {

@@ -3,7 +3,7 @@ package com.bulkflow.supply.platform.eb7747u20241f109.shared.infrastructure.even
 import org.springframework.stereotype.Component;
 import org.springframework.context.ApplicationEventPublisher;
 import lombok.RequiredArgsConstructor;
-import com.bulkflow.supply.platform.shared.domain.model.aggregates.AbstractDomainAggregateRoot;
+import com.bulkflow.supply.platform.eb7747u20241f109.shared.domain.model.aggregates.AbstractDomainAggregateRoot;
 
 
 @Component
